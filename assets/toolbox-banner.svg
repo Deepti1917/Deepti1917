@@ -1,0 +1,22 @@
+<svg width="900" height="68" viewBox="0 0 900 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="secBg2" x1="0" y1="0" x2="900" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6F2" />
+      <stop offset="100%" stop-color="#EFE5E8" />
+    </linearGradient>
+    <pattern id="secDots2" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#C9B8B4" fill-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect width="900" height="68" rx="12" fill="url(#secBg2)" />
+  <rect width="900" height="68" rx="12" fill="url(#secDots2)" />
+  <rect x="0.75" y="0.75" width="898.5" height="66.5" rx="11.25" stroke="#E2D5D2" stroke-width="1.5" />
+
+  <text x="36" y="42" fill="#231F20" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="26" font-weight="bold">
+    my toolbox
+  </text>
+
+  <path d="M845 20 Q845 34 859 34 Q845 34 845 48 Q845 34 831 34 Q845 34 845 20 Z" fill="#231F20" />
+  <path d="M812 28 Q812 34 818 34 Q812 34 812 40 Q812 34 806 34 Q812 34 812 28 Z" fill="#8C7A76" />
+</svg>

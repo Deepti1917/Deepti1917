@@ -1,0 +1,36 @@
+<svg width="320" height="190" viewBox="0 0 320 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="190" rx="10" fill="#FAF6F2" />
+  <rect x="0.75" y="0.75" width="318.5" height="188.5" rx="9.25" stroke="#E2D5D2" stroke-width="1.5" />
+
+  
+  <rect x="16" y="14" width="96" height="20" rx="10" fill="#EFE2E4" />
+  <text x="26" y="27" fill="#5C484A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="bold">
+    FLASHCARD · 02
+  </text>
+  <text x="296" y="28" fill="#8C7A76" font-family="Georgia, serif" font-size="13">✦</text>
+
+  
+  <text x="16" y="54" fill="#8C7A76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="bold">
+    Q: RELIABLE EVENT DELIVERY?
+  </text>
+  <text x="16" y="71" fill="#231F20" font-family="Georgia, serif" font-size="12">
+    Dispatch order webhooks without
+  </text>
+  <text x="16" y="86" fill="#231F20" font-family="Georgia, serif" font-size="12">
+    duplicates or leaked secrets.
+  </text>
+
+  <line x1="16" y1="100" x2="304" y2="100" stroke="#E2D5D2" stroke-dasharray="3 3" />
+
+  
+  <text x="16" y="118" fill="#5C6B5E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="bold">
+    OUTPUT · 71/71 TESTS PASSING
+  </text>
+  <rect x="16" y="126" width="288" height="48" rx="6" fill="#F2ECE8" />
+  <text x="24" y="145" fill="#231F20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    ✓ 200 OK delivered in ~2.0s
+  </text>
+  <text x="24" y="162" fill="#4A3F3D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    ✓ Idempotency + SSRF block active
+  </text>
+</svg>

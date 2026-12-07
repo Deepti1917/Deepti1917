@@ -7,15 +7,15 @@
 
 <!-- TOP LINKS BAR -->
 <a href="#things-ive-made"><strong>TOP REPOS</strong></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/deepti-srivastava-325329314"><strong>LINKEDIN</strong></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
 <a href="mailto:ide.deepti04@gmail.com"><strong>SAY HI</strong></a>
 
 <br /><br />
 
-<!-- INTRO PITCH -->
-<sub>i build backend systems that get the job done without breaking the fourth wall of errors, and love to read between the numbers and what they talk about.</sub>
+<!-- SOFTCORE BIO & FOCUS CARD -->
+<img src="./assets/about-card.svg" alt="About Deepti" width="100%" />
 
 <br /><br />
 
@@ -25,7 +25,7 @@
 
 <br /><br />
 
-<!-- 3-COLUMN REPO GRID WITH Q&A FLASHCARDS -->
+<!-- 3-COLUMN REPO GRID WITH LARGER Q&A FLASHCARDS -->
 <table>
   <tr>
     <td width="33.3%" valign="top">
@@ -33,42 +33,36 @@
         <img src="./assets/card-moltol.svg" alt="MolTol Q&A Flashcard" width="100%" />
       </a>
       <br /><br />
-      <strong>moltol</strong>
-      <br />
-      <sub>autonomous multi-agent ai commerce swarm automating group bulk-buying and rto-guard pricing across tier-2/3 cities.</sub>
-      <br /><br />
-      <sub><a href="https://github.com/Deepti1917/moltol-frontend">code</a> · python · fastapi · sql</sub>
+      <h3>moltol</h3>
+      <p>autonomous multi-agent ai commerce swarm automating group bulk-buying and rto-guard pricing across tier-2/3 cities.</p>
+      <p><a href="https://github.com/Deepti1917/moltol-frontend"><strong>view code →</strong></a> · <code>python</code> <code>fastapi</code> <code>sql</code></p>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://github.com/Deepti1917/webhook-platform">
         <img src="./assets/card-webhook.svg" alt="Webhook Platform Q&A Flashcard" width="100%" />
       </a>
       <br /><br />
-      <strong>webhook platform</strong>
-      <br />
-      <sub>event-driven notification engine with idempotent delivery, encrypted keys, ssrf protection, and isolated docker containers.</sub>
-      <br /><br />
-      <sub><a href="https://github.com/Deepti1917/webhook-platform">code</a> · java · spring boot · postgres</sub>
+      <h3>webhook platform</h3>
+      <p>event-driven notification engine with idempotent delivery, encrypted secrets, ssrf protection, and isolated docker containers.</p>
+      <p><a href="https://github.com/Deepti1917/webhook-platform"><strong>view code →</strong></a> · <code>java</code> <code>spring boot</code> <code>postgres</code></p>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://github.com/Deepti1917/Problem-1-bond-pricing-engine">
         <img src="./assets/card-bond.svg" alt="Bond Pricing Engine Q&A Flashcard" width="100%" />
       </a>
       <br /><br />
-      <strong>bond pricing engine</strong>
-      <br />
-      <sub>quantitative fixed-income valuation engine computing dirty/clean prices, yield to maturity, and duration sensitivities.</sub>
-      <br /><br />
-      <sub><a href="https://github.com/Deepti1917/Problem-1-bond-pricing-engine">code</a> · quant · finance · algorithms</sub>
+      <h3>bond pricing engine</h3>
+      <p>quantitative fixed-income valuation engine computing dirty and clean prices, yield to maturity, and duration sensitivities.</p>
+      <p><a href="https://github.com/Deepti1917/Problem-1-bond-pricing-engine"><strong>view code →</strong></a> · <code>quant</code> <code>finance</code> <code>algorithms</code></p>
     </td>
   </tr>
 </table>
 
 <br />
 
-<sub>✦ aws technical essentials · nptel machine learning & marketing analytics (91%) · top 25 neopat codeathon ✦</sub>
+<p>✦ <strong>highlights:</strong> aws technical essentials · nptel machine learning &amp; marketing analytics (91%) · top 25 neopat codeathon ✦</p>
 
-<br /><br />
+<br />
 
 <!-- TOOLBOX SECTION BANNER -->
 <img src="./assets/toolbox-banner.svg" alt="my toolbox" width="100%" />
@@ -82,6 +76,6 @@
 
 <br /><br />
 
-<sub>rest apis · multi-agent systems · sql · machine learning · data analytics · tableau</sub>
+<p><code>rest apis</code> · <code>multi-agent systems</code> · <code>sql &amp; data modeling</code> · <code>machine learning</code> · <code>quantitative analysis</code> · <code>tableau</code></p>
 
 </div>

@@ -1,0 +1,33 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="12" fill="#FAF6F2" />
+  <rect x="0.75" y="0.75" width="318.5" height="218.5" rx="11.25" stroke="#E2D5D2" stroke-width="1.5" />
+
+  <rect x="16" y="14" width="112" height="24" rx="12" fill="#EFE2E4" />
+  <text x="26" y="30" fill="#5C484A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="bold">
+    FLASHCARD · 03
+  </text>
+  <text x="292" y="31" fill="#8C7A76" font-family="Georgia, serif" font-size="16">✦</text>
+
+  <text x="16" y="60" fill="#8C7A76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="bold">
+    Q: WHAT DO THE NUMBERS SAY?
+  </text>
+  <text x="16" y="82" fill="#231F20" font-family="Georgia, serif" font-size="14.5">
+    Discount cash flows to price
+  </text>
+  <text x="16" y="101" fill="#231F20" font-family="Georgia, serif" font-size="14.5">
+    bonds &amp; measure rate risk.
+  </text>
+
+  <line x1="16" y1="117" x2="304" y2="117" stroke="#E2D5D2" stroke-dasharray="4 4" />
+
+  <text x="16" y="138" fill="#4A5D4E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="bold">
+    OUTPUT · VALUATION ENGINE
+  </text>
+  <rect x="16" y="148" width="288" height="56" rx="8" fill="#F2ECE8" />
+  <text x="24" y="170" fill="#231F20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="bold">
+    ✓ Clean/Dirty Price + Accrued
+  </text>
+  <text x="24" y="191" fill="#4A3F3D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    ✓ YTM, Duration &amp; Convexity
+  </text>
+</svg>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" width="480" height="370" fill="none">
+  <defs>
+    <radialGradient id="glowA" cx="85%" cy="80%" r="65%">
+      <stop offset="0%" stop-color="#EBD2CB" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#EBD2CB" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#F8F5F0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="15%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#F3E7DD" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#F8F5F0" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="clipQ1">
+      <rect x="72" y="82" width="0" height="36">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="discrete"
+          values="0;0;14.1;28.2;42.4;56.5;70.6;84.7;98.8;113.0;127.1;141.2;155.3;169.4;183.6;197.7;211.8;225.9;240.0;254.2;268.3;282.4;296.5;352.6;352.6;0" keyTimes="0;0.0400;0.0468;0.0536;0.0605;0.0673;0.0741;0.0809;0.0877;0.0945;0.1014;0.1082;0.1150;0.1218;0.1286;0.1355;0.1423;0.1491;0.1559;0.1627;0.1695;0.1764;0.1832;0.1900;0.9600;1" />
+      </rect>
+    </clipPath>
+    <clipPath id="clipQ2">
+      <rect x="72" y="118" width="0" height="36">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="discrete"
+          values="0;0;14.1;28.2;42.4;56.5;70.6;84.7;98.8;113.0;127.1;141.2;155.3;169.4;183.6;197.7;211.8;225.9;240.0;254.2;310.3;310.3;0" keyTimes="0;0.2000;0.2068;0.2137;0.2205;0.2274;0.2342;0.2411;0.2479;0.2547;0.2616;0.2684;0.2753;0.2821;0.2889;0.2958;0.3026;0.3095;0.3163;0.3232;0.3300;0.9600;1" />
+      </rect>
+    </clipPath>
+    <clipPath id="clipA1">
+      <rect x="72" y="186" width="0" height="34">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="discrete"
+          values="0;0;12.3;24.6;37.0;49.3;61.6;73.9;86.2;98.6;110.9;123.2;135.5;147.8;160.2;172.5;184.8;197.1;209.4;221.8;234.1;246.4;258.7;271.0;283.4;295.7;350.0;350.0;0" keyTimes="0;0.4000;0.4056;0.4112;0.4168;0.4224;0.4280;0.4336;0.4392;0.4448;0.4504;0.4560;0.4616;0.4672;0.4728;0.4784;0.4840;0.4896;0.4952;0.5008;0.5064;0.5120;0.5176;0.5232;0.5288;0.5344;0.5400;0.9600;1" />
+      </rect>
+    </clipPath>
+    <clipPath id="clipA2">
+      <rect x="72" y="220" width="0" height="34">
+        <animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="discrete"
+          values="0;0;12.3;24.6;37.0;49.3;61.6;73.9;86.2;98.6;110.9;123.2;135.5;147.8;160.2;172.5;184.8;197.1;209.4;221.8;234.1;246.4;258.7;271.0;283.4;295.7;308.0;320.3;374.6;374.6;0" keyTimes="0;0.5500;0.5552;0.5604;0.5656;0.5707;0.5759;0.5811;0.5863;0.5915;0.5967;0.6019;0.6070;0.6122;0.6174;0.6226;0.6278;0.6330;0.6381;0.6433;0.6485;0.6537;0.6589;0.6641;0.6693;0.6744;0.6796;0.6848;0.6900;0.9600;1" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'Consolas', 'Liberation Mono', Menlo, monospace;
+    }
+    .eyebrow {
+      font-size: 18.5px;
+      letter-spacing: 0.4px;
+    }
+    .q-text {
+      font-size: 23.5px;
+      font-weight: 600;
+    }
+    .a-text {
+      font-size: 20.5px;
+    }
+    .badge-text {
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .tag-text {
+      font-size: 17px;
+      font-weight: 500;
+    }
+
+    .cycle-fade {
+      animation: cycleFade 10s ease infinite;
+    }
+    .divider-mid, .badge-a {
+      animation: fadeOutput 10s ease infinite;
+    }
+    .tag-1 { animation: fadeTag1 10s ease infinite; }
+    .tag-2 { animation: fadeTag2 10s ease infinite; }
+    .tag-3 { animation: fadeTag3 10s ease infinite; }
+
+    .cursor-q1 { animation: visQ1 10s step-end infinite, blink 0.6s step-end infinite; }
+    .cursor-q2 { animation: visQ2 10s step-end infinite, blink 0.6s step-end infinite; }
+    .cursor-a1 { animation: visA1 10s step-end infinite, blink 0.6s step-end infinite; }
+    .cursor-a2 { animation: visA2 10s step-end infinite, blink 0.6s step-end infinite; }
+
+    .sparkle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: twinkle 3.6s ease-in-out infinite;
+    }
+
+    @keyframes cycleFade {
+      0%, 91%   { opacity: 1; }
+      96%, 100% { opacity: 0; }
+    }
+    @keyframes fadeOutput {
+      0%, 35%   { opacity: 0; }
+      39%, 91%  { opacity: 1; }
+      96%, 100% { opacity: 0; }
+    }
+    @keyframes fadeTag1 {
+      0%, 69%   { opacity: 0; }
+      74%, 91%  { opacity: 1; }
+      96%, 100% { opacity: 0; }
+    }
+    @keyframes fadeTag2 {
+      0%, 72%   { opacity: 0; }
+      77%, 91%  { opacity: 1; }
+      96%, 100% { opacity: 0; }
+    }
+    @keyframes fadeTag3 {
+      0%, 75%   { opacity: 0; }
+      80%, 91%  { opacity: 1; }
+      96%, 100% { opacity: 0; }
+    }
+
+    @keyframes visQ1 {
+      0%, 3.9%  { opacity: 0; }
+      4%, 19.5% { opacity: 1; }
+      19.6%, 100% { opacity: 0; }
+    }
+    @keyframes visQ2 {
+      0%, 19.9% { opacity: 0; }
+      20%, 35%  { opacity: 1; }
+      35.1%, 100% { opacity: 0; }
+    }
+    @keyframes visA1 {
+      0%, 39.9% { opacity: 0; }
+      40%, 54.5% { opacity: 1; }
+      54.6%, 100% { opacity: 0; }
+    }
+    @keyframes visA2 {
+      0%, 54.9% { opacity: 0; }
+      55%, 73%  { opacity: 1; }
+      73.1%, 100% { opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 49%   { fill-opacity: 1; }
+      50%, 100% { fill-opacity: 0; }
+    }
+    @keyframes twinkle {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50%      { transform: scale(1.18); opacity: 1; }
+    }
+  ]]></style>
+
+  <!-- Softcore Pastel Base & Floral Glows -->
+  <rect x="0.5" y="0.5" width="479" height="369" rx="18" fill="#F8F5F0" stroke="#D2C6BC" stroke-width="1"/>
+  <rect x="1" y="1" width="478" height="368" rx="17" fill="url(#glowA)"/>
+  <rect x="1" y="1" width="478" height="368" rx="17" fill="url(#glowB)"/>
+
+  <!-- Subtle Botanical Petal Silhouettes -->
+  <ellipse cx="426" cy="292" rx="44" ry="26" transform="rotate(-24 426 292)" fill="#EBD2CB" opacity="0.38"/>
+  <ellipse cx="446" cy="264" rx="28" ry="18" transform="rotate(18 446 264)" fill="#F3E7DD" opacity="0.34"/>
+  <ellipse cx="48" cy="40" rx="34" ry="18" transform="rotate(14 48 40)" fill="#F3E7DD" opacity="0.30"/>
+
+  <!-- Frosted Flashcard Container -->
+  <rect x="16" y="16" width="448" height="338" rx="14" fill="#FBF8F4" fill-opacity="0.90" stroke="#D2C6BC" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <text x="34" y="50" class="mono eyebrow" fill="#7E726C">03 · bond pricing engine</text>
+  <path class="sparkle" d="M432 34 C432 40 434 42 440 42 C434 42 432 44 432 50 C432 44 430 42 424 42 C430 42 432 40 432 34 Z" fill="#9C726A"/>
+  <line x1="34" y1="68" x2="446" y2="68" stroke="#D2C6BC" stroke-width="1" stroke-opacity="0.85"/>
+
+  <!-- Q Prompt Section (Typing Effect) -->
+  <g class="cycle-fade">
+    <rect x="34" y="90" width="28" height="28" rx="8" fill="#EFE2DF" stroke="#9C726A" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="43" y="110" class="mono badge-text" fill="#9C726A">Q</text>
+
+    <g clip-path="url(#clipQ1)">
+      <text x="72" y="110" class="mono q-text" fill="#302826">how do you value bonds</text>
+    </g>
+    <rect class="cursor-q1" x="72" y="90" width="3" height="24" rx="1" fill="#9C726A">
+      <animate attributeName="x" dur="10s" repeatCount="indefinite" calcMode="discrete"
+        values="72.0;72.0;86.1;100.2;114.4;128.5;142.6;156.7;170.8;185.0;199.1;213.2;227.3;241.4;255.6;269.7;283.8;297.9;312.0;326.2;340.3;354.4;368.5;382.6;382.6;72.0" keyTimes="0;0.0400;0.0468;0.0536;0.0605;0.0673;0.0741;0.0809;0.0877;0.0945;0.1014;0.1082;0.1150;0.1218;0.1286;0.1355;0.1423;0.1491;0.1559;0.1627;0.1695;0.1764;0.1832;0.1900;0.9600;1" />
+    </rect>
+
+    <g clip-path="url(#clipQ2)">
+      <text x="72" y="146" class="mono q-text" fill="#302826">&amp; rate sensitivity?</text>
+    </g>
+    <rect class="cursor-q2" x="72" y="126" width="3" height="24" rx="1" fill="#9C726A">
+      <animate attributeName="x" dur="10s" repeatCount="indefinite" calcMode="discrete"
+        values="72.0;72.0;86.1;100.2;114.4;128.5;142.6;156.7;170.8;185.0;199.1;213.2;227.3;241.4;255.6;269.7;283.8;297.9;312.0;326.2;340.3;340.3;72.0" keyTimes="0;0.2000;0.2068;0.2137;0.2205;0.2274;0.2342;0.2411;0.2479;0.2547;0.2616;0.2684;0.2753;0.2821;0.2889;0.2958;0.3026;0.3095;0.3163;0.3232;0.3300;0.9600;1" />
+    </rect>
+
+    <!-- Middle Divider -->
+    <line class="divider-mid" x1="34" y1="172" x2="446" y2="172" stroke="#D2C6BC" stroke-width="1" stroke-opacity="0.75"/>
+
+    <!-- A Output Section (Streaming Output Effect) -->
+    <g class="badge-a">
+      <rect x="34" y="194" width="28" height="28" rx="8" fill="#EEEAE6" stroke="#7E726C" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="43" y="214" class="mono badge-text" fill="#7E726C">A</text>
+    </g>
+
+    <g clip-path="url(#clipA1)">
+      <text x="72" y="212" class="mono a-text" fill="#4D423F">&gt; dirty/clean prices, ytm</text>
+    </g>
+    <rect class="cursor-a1" x="72" y="194" width="3" height="22" rx="1" fill="#7E726C">
+      <animate attributeName="x" dur="10s" repeatCount="indefinite" calcMode="discrete"
+        values="72.0;72.0;84.3;96.6;109.0;121.3;133.6;145.9;158.2;170.6;182.9;195.2;207.5;219.8;232.2;244.5;256.8;269.1;281.4;293.8;306.1;318.4;330.7;343.0;355.4;367.7;380.0;380.0;72.0" keyTimes="0;0.4000;0.4056;0.4112;0.4168;0.4224;0.4280;0.4336;0.4392;0.4448;0.4504;0.4560;0.4616;0.4672;0.4728;0.4784;0.4840;0.4896;0.4952;0.5008;0.5064;0.5120;0.5176;0.5232;0.5288;0.5344;0.5400;0.9600;1" />
+    </rect>
+
+    <g clip-path="url(#clipA2)">
+      <text x="72" y="246" class="mono a-text" fill="#4D423F">  &amp; duration sensitivities.</text>
+    </g>
+    <rect class="cursor-a2" x="72" y="228" width="3" height="22" rx="1" fill="#7E726C">
+      <animate attributeName="x" dur="10s" repeatCount="indefinite" calcMode="discrete"
+        values="72.0;72.0;84.3;96.6;109.0;121.3;133.6;145.9;158.2;170.6;182.9;195.2;207.5;219.8;232.2;244.5;256.8;269.1;281.4;293.8;306.1;318.4;330.7;343.0;355.4;367.7;380.0;392.3;404.6;404.6;72.0" keyTimes="0;0.5500;0.5552;0.5604;0.5656;0.5707;0.5759;0.5811;0.5863;0.5915;0.5967;0.6019;0.6070;0.6122;0.6174;0.6226;0.6278;0.6330;0.6381;0.6433;0.6485;0.6537;0.6589;0.6641;0.6693;0.6744;0.6796;0.6848;0.6900;0.9600;1" />
+    </rect>
+
+    <!-- Tech Stack Pills -->
+    <g>
+      <g class="tag-1"><rect x="34.0" y="296" width="75.5" height="34" rx="9" fill="#F8F5F0" stroke="#D2C6BC" stroke-width="1.2"/><text x="46.0" y="318.5" class="mono tag-text" fill="#302826">quant</text></g>
+    <g class="tag-2"><rect x="119.5" y="296" width="96.1" height="34" rx="9" fill="#F8F5F0" stroke="#D2C6BC" stroke-width="1.2"/><text x="131.5" y="318.5" class="mono tag-text" fill="#302826">finance</text></g>
+    <g class="tag-3"><rect x="225.6" y="296" width="127.0" height="34" rx="9" fill="#F8F5F0" stroke="#D2C6BC" stroke-width="1.2"/><text x="237.6" y="318.5" class="mono tag-text" fill="#302826">algorithms</text></g>
+    </g>
+  </g>
+</svg>

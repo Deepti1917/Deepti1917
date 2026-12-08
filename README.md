@@ -44,7 +44,7 @@
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://github.com/Deepti1917/moltol-frontend">
-        <img src="./assets/card-moltol.svg" alt="moltol" width="100%" />
+        <img src="./assets/card-moltol.svg" alt="MolTol Q&amp;A Flashcard" width="100%" />
       </a>
       <h3>moltol</h3>
       <p>autonomous multi-agent ai commerce swarm automating group bulk-buying and rto-guard pricing across tier-2/3 cities.</p>
@@ -52,7 +52,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://github.com/Deepti1917/webhook-platform">
-        <img src="./assets/card-webhook.svg" alt="webhook platform" width="100%" />
+        <img src="./assets/card-webhook.svg" alt="Webhook Platform Q&amp;A Flashcard" width="100%" />
       </a>
       <h3>webhook platform</h3>
       <p>event-driven notification engine with idempotent delivery, encrypted secrets, ssrf protection, and isolated docker containers.</p>
@@ -60,7 +60,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://github.com/Deepti1917/Problem-1-bond-pricing-engine">
-        <img src="./assets/card-bond.svg" alt="bond pricing engine" width="100%" />
+        <img src="./assets/card-bond.svg" alt="Bond Pricing Engine Q&amp;A Flashcard" width="100%" />
       </a>
       <h3>bond pricing engine</h3>
       <p>quantitative fixed-income valuation engine computing dirty and clean prices, yield to maturity, and duration sensitivities.</p>
@@ -70,7 +70,7 @@
 </table>
 
 <p align="center">
-  ✦ aws technical essentials · nptel machine learning &amp; marketing analytics (91%) · top 25 neopat codeathon ✦
+  <img src="./assets/highlights-card.png" alt="Highlights and Milestones" width="100%" />
 </p>
 
 <br />
